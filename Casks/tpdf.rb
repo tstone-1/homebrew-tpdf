@@ -1,6 +1,6 @@
 cask "tpdf" do
-  version "26.12.0"
-  sha256 "6ef93fdef46135724d2cd52480fa0a2569dde4c7bf15cf18ee78e465046da249"
+  version "26.12.1"
+  sha256 "6b02acf2a6b2030e064984b71214b605c9f1c7521d396db1b1cede8f467b1859"
 
   url "https://github.com/tstone-1/tpdf/releases/download/v#{version}/tpdf_#{version}_aarch64.dmg"
   name "tpdf"
